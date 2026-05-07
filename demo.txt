@@ -1,0 +1,54 @@
+Hello Vishva,
+
+Please review the following details from today’s system log.
+
+User emails found in the report:
+rahul.patel99@gmail.com, support_team@company.co.in, admin@site.org , manan.1811_prajapati@yahoo.com 
+
+Contact numbers recorded:
+9876543210, 9123456789, +91-9988776655
+
+Server URLs accessed:
+https://www.example.com/home
+http://test-site.org/login
+https://sub.domain.co.in/page?id=45
+
+The event happened on 05-11-2026 at 18:45.
+Another backup was taken on 07-11-2026 at 09:05.
+
+Prices of items purchased were ₹499, ₹1,299.00 and ₹2500.
+
+Vehicle entries in parking:
+GJ01AB1234, MH20CD5678
+
+Error logs:
+Error: Invalid user input detected
+Error: Connection timeout
+Warning: Low disk space
+
+Here are some hashtags from social media:
+#Python #100DaysOfCode #RegexPractice #AI2026
+
+Files uploaded to server:
+image1.jpg, report_final.pdf, photo.png, data.csv
+
+Random text with extra     spaces and duplicate duplicate words.
+
+Some HTML content:
+<div class="container">
+    <p>This is a sample paragraph inside HTML tags.</p>
+</div>
+
+IP addresses detected:
+192.168.1.1, 10.0.0.254
+
+Time stamps:
+23:59, 08:30, 14:05
+
+Words ending with ing:
+running, testing, coding, learning
+
+Text inside brackets (important note), (regex practice), (check this)
+
+Password examples:
+Pass@123, weakpass, Strong#2026
